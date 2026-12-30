@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iyappan Asaithambi portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio for an Epicor Kinetic and E10 technical consultant. Visitors read a summary, areas of expertise, experience timeline, selected project case studies, skills and contact links. Black and white layout with a mint colour field and a drawn diagram of an ERP upgrade flow. Also known as a CV site, personal website or resume page.">
+<meta name="description" content="Iyappan Asaithambi, Epicor Kinetic and E10 technical consultant with 7 years of experience in BPMs, Epicor Functions, Application Studio, Product Configurator, REST integrations and Classic to Kinetic uplift.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#0d0d0d,#f2f2f2);--soft:light-dark(#555,#a8a8a8);--line:light-dark(#e2e2e2,#262626);--mint:#b8f5d0;--mintInk:#0d0d0d;--field:light-dark(#b8f5d0,#0f2a1c);--fieldInk:light-dark(#0d0d0d,#b8f5d0);--card:light-dark(#f6f6f6,#0e0e0e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,6vw,64px);font-weight:700}
+h2{font-size:clamp(30px,4vw,44px);font-weight:700;margin-bottom:28px}
+h3{font-size:21px;font-weight:700}
+p{margin:0 0 14px;max-width:68ch}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.line{border-top:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:"Space Grotesk",sans-serif;font-size:18px}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;color:var(--soft)}
+nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--card)}
+@media(max-width:700px){nav .links{display:none}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(82vh,760px)}
+.hero .text{padding:clamp(40px,6vw,88px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:22px}
+.role{font-size:19px;color:var(--soft);max-width:34ch}
+.lede{font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,nav a:focus-visible{outline:3px solid #2bbf74;outline-offset:3px}
+.hero .pic{background:var(--field);color:var(--fieldInk);display:flex;align-items:center;justify-content:center;padding:clamp(24px,4vw,56px)}
+.hero .pic svg{width:100%;height:auto;max-height:620px}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:4px}
+.stats div{font-size:14px;color:var(--soft)}
+.stats strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:34px;color:var(--ink);line-height:1.1}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero .pic{order:-1;min-height:300px}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
+.card{background:var(--card);border-radius:16px;padding:24px}
+.card h3{margin-bottom:10px}
+.card p{color:var(--soft);margin:0}
+.tl{display:grid;gap:0}
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;padding:28px 0;border-top:1px solid var(--line)}
+.job .when{color:var(--soft);font-size:15px}
+.job .when strong{display:block;color:var(--ink);font-size:17px;font-family:"Space Grotesk",sans-serif}
+.job ul{margin:12px 0 0;padding-left:20px}
+.job li{margin-bottom:6px}
+.now{display:inline-block;background:var(--mint);color:var(--mintInk);font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;margin-top:6px}
+@media(max-width:640px){.job{grid-template-columns:minmax(0,1fr);gap:8px}}
+.cases{display:grid;gap:18px}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px;padding:32px;border-radius:20px;background:var(--card)}
+.case .tag{font-size:14px;color:var(--soft);margin-bottom:10px}
+.case h3{font-size:clamp(22px,2.6vw,30px)}
+.steps{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.steps li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start}
+.steps li::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--mint);border:2px solid var(--ink);margin-top:5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid var(--line)}
+@media(max-width:760px){.case{grid-template-columns:minmax(0,1fr);padding:24px}}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px}
+.skills h3{font-size:17px;margin-bottom:12px}
+.skills ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.skills li{font-size:15px;padding:7px 13px;border-radius:999px;background:var(--card)}
+.contact{background:var(--ink);color:var(--bg)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center}
+.contact p{color:inherit;opacity:.8}
+.contact .btn{border-color:var(--bg)}.contact .mail{opacity:1;font-size:17px;overflow-wrap:anywhere}
+.contact .btn.main{background:var(--mint);color:var(--mintInk);border-color:var(--mint)}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><b>Iyappan Asaithambi</b>
+<div class="links"><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero">
+  <div class="text">
+    <h1>Iyappan Asaithambi</h1>
+    <div class="role">Epicor Kinetic and E10 Technical Consultant, Chennai, India</div>
+    <p class="lede">I turn manufacturing and supply chain requirements into Epicor solutions that people can rely on every day: BPMs and Epicor Functions, Application Studio screens, Product Configurators, REST integrations and Classic to Kinetic uplifts.</p>
+    <div class="stats">
+      <div><strong>7 years</strong>on Epicor E10 and Kinetic</div>
+      <div><strong>Classic to Kinetic</strong>uplift, incl. Configurator</div>
+    </div>
+    <div class="btns"><a class="btn main" href="#contact">Get in touch</a><a class="btn" href="#work">See my work</a></div>
+  </div>
+  <div class="pic" aria-hidden="true">
+    <svg viewBox="0 0 520 520" fill="none" stroke="currentColor" stroke-width="2.5" font-family="Space Grotesk, sans-serif">
+      <!-- classic -->
+      <rect x="30" y="40" width="190" height="130" rx="14" style="fill:var(--bg)"/>
+      <rect x="30" y="40" width="190" height="30" rx="14" fill="currentColor" opacity=".12"/>
+      <circle cx="50" cy="55" r="5" fill="currentColor"/><circle cx="66" cy="55" r="5" fill="currentColor" opacity=".5"/>
+      <text x="48" y="100" font-size="18" font-weight="700" fill="currentColor" stroke="none">Classic</text>
+      <rect x="48" y="115" width="120" height="10" rx="5" fill="currentColor" opacity=".25" stroke="none"/>
+      <rect x="48" y="134" width="80" height="10" rx="5" fill="currentColor" opacity=".25" stroke="none"/>
+      <!-- arrow -->
+      <path d="M220 105 C300 105 300 105 300 175" stroke-dasharray="6 7"/>
+      <path d="M290 165 L300 180 L310 165"/>
+      <!-- kinetic -->
+      <rect x="170" y="185" width="320" height="200" rx="18" style="fill:var(--bg)"/>
+      <rect x="170" y="185" width="320" height="40" rx="18" fill="currentColor" opacity=".9"/>
+      <text x="192" y="212" font-size="18" font-weight="700" style="fill:var(--bg)" stroke="none">Kinetic</text>
+      <rect x="192" y="245" width="130" height="56" rx="10" fill="currentColor" opacity=".1"/>
+      <text x="206" y="279" font-size="15" font-weight="500" fill="currentColor" stroke="none">BPM</text>
+      <rect x="338" y="245" width="130" height="56" rx="10" fill="currentColor" opacity=".1"/>
+      <text x="352" y="279" font-size="15" font-weight="500" fill="currentColor" stroke="none">Functions</text>
+      <rect x="192" y="313" width="130" height="56" rx="10" fill="currentColor" opacity=".1"/>
+      <text x="206" y="347" font-size="15" font-weight="500" fill="currentColor" stroke="none">App Studio</text>
+      <rect x="338" y="313" width="130" height="56" rx="10" fill="currentColor" opacity=".1"/>
+      <text x="352" y="347" font-size="15" font-weight="500" fill="currentColor" stroke="none">Configurator</text>
+      <!-- integrations -->
+      <path d="M100 300 L170 300"/><circle cx="80" cy="300" r="22" style="fill:var(--bg)"/>
+      <text x="62" y="345" font-size="14" fill="currentColor" stroke="none">REST API</text>
+      <path d="M72 300 h16 M80 292 v16"/>
+      <path d="M330 385 L330 440"/><rect x="250" y="440" width="160" height="50" rx="25" style="fill:var(--bg)"/>
+      <text x="272" y="471" font-size="15" font-weight="500" fill="currentColor" stroke="none">BAQ · SSRS · BI</text>
+      <path d="M430 185 L430 130"/><circle cx="430" cy="105" r="25" style="fill:var(--bg)"/>
+      <path d="M418 105 l8 8 l16 -16"/>
+      <text x="380" y="62" font-size="14" fill="currentColor" stroke="none">Tested in pilot</text>
+    </svg>
+  </div>
+</header>
+
+<section id="expertise" class="band line"><div class="wrap">
+  <h2>What I work on</h2>
+  <div class="grid" id="areas"></div>
+</div></section>
+
+<section id="experience" class="band line"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="tl">
+    <div class="job">
+      <div class="when"><strong>7 years</strong>Epicor Kinetic and E10<br><span class="now">2019 to present</span></div>
+      <div><h3>Epicor Technical and Techno-functional Consultant</h3>
+        <p style="margin-top:10px">Customization, reporting, integrations and upgrades for Epicor Kinetic and E10 across manufacturing, supply chain, finance and order management.</p>
+        <ul id="exp"></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="work" class="band line"><div class="wrap">
+  <h2>Selected work</h2>
+  <div class="cases" id="cases"></div>
+</div></section>
+
+<section id="skills" class="band line"><div class="wrap">
+  <h2>Skills and education</h2>
+  <div class="skills" id="skillset"></div>
+</div></section>
+
+<section id="contact" class="band contact"><div class="wrap">
+  <div><h2>Let's talk Epicor</h2>
+    <p>Happy to swap notes on BPMs, Product Configurator and Kinetic upgrades, or to talk through an Epicor challenge your team is facing.</p></div>
+  <div><p class="mail">Email: <a href="mailto:iyappan1997official@gmail.com">iyappan1997official@gmail.com</a></p>
+  <p class="mail">Phone and WhatsApp: <a href="tel:+918667426133">+91 86674 26133</a></p>
+  <div class="btns"><a class="btn main" href="https://wa.me/918667426133" rel="noopener">Chat on WhatsApp</a><a class="btn" href="https://www.linkedin.com/in/iyappan-asaithambi/" rel="noopener">LinkedIn</a><a class="btn" href="https://www.epiusers.help/u/Iyappan" rel="noopener">EpiUsers profile</a></div></div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Iyappan Asaithambi · Epicor Kinetic and E10 Technical Consultant · Chennai, India</div></footer>
+
+<script>
+{
+const areas=[
+ ["Classic to Kinetic uplift","Moving Classic customizations, BPMs and Product Configurators to Kinetic, then reworking and retesting what does not carry over."],
+ ["Integrations","Connecting Epicor with external systems through the Epicor REST API, webhooks, scheduled scripts and file-based interfaces."],
+ ["Migration","Data migration into Epicor with DMT, and moves from E10 to Kinetic with business processes intact."],
+ ["Business logic","BPMs and Epicor Functions, written with C# and LINQ."],
+ ["User experience","Application Studio and Kinetic customization, so screens match how people actually work."],
+ ["Data and reporting","BAQs and dashboards, SSRS report and BAQ report customization, SQL and Power BI."],
+ ["Multi-company environments","Setups across manufacturing, supply chain, finance and inventory."],
+ ["Business process automation","Automating approvals, updates and notifications with BPMs, Epicor Functions and scheduled processes, so routine work runs without manual steps."],
+ ["Critical production support","Supporting live production systems during critical hours: finding the cause fast, fixing it safely and keeping the business running."],
+ ["Post-implementation support","From requirements, configuration and UAT through go-live, then fixing issues and refining the system as the business changes."]
+];
+const exp=[
+ "Uplifted Classic customizations, BPMs and Product Configurators to Kinetic, rebuilding screens in Application Studio where needed",
+ "Integrated Epicor with external systems through REST APIs, webhooks, scheduled scripts and file-based interfaces",
+ "Handled data migration with DMT and E10 to Kinetic moves, including testing and fixes afterwards",
+ "Built BPMs, Epicor Functions, BAQs, dashboards and SSRS reports to automate and report on business processes",
+ "Worked with business teams from requirement gathering and solution design through UAT and go-live, followed by post-implementation support",
+ "Supported multi-company environments, including critical production support during business-critical hours"
+];
+const cases=[
+ {tag:"Upgrade · Manufacturing",t:"Product Configurator uplift from Classic to Kinetic",
+  d:"Uplifted 100% of the Product Configurators from Classic to Kinetic with the same functionality and the same BOM output, so sales and engineering kept getting exactly the results they relied on, on a faster, modern platform.",
+  s:["Kept every configurator's business logic intact: same inputs, same rules and the same BOM output","Adapted UD Methods code to the Kinetic platform, reworking what does not carry over from Classic instead of copying it","Optimized configurators to load and run faster in Kinetic","Validated each configurator in a pilot environment, comparing BOM output against Classic before go-live","Kept naming conventions consistent so rules stay easy to maintain after the move"],
+  c:["Kinetic Configurator","UD Methods","C#","BOM output","Pilot testing"]},
+ {tag:"Integration",t:"Connecting Epicor to external systems",
+  d:"Built the links between Epicor and the systems around it, so data moves without re-keying.",
+  s:["Epicor REST API calls for real-time exchange","Webhooks and scheduled scripts for event and batch flows","File-based interfaces where the other side needs them"],
+  c:["Epicor REST API","Webhooks","Epicor Functions"]},
+ {tag:"Migration and reporting",t:"Data migration and business reporting",
+  d:"Loaded data into Epicor with DMT during E10 to Kinetic moves, then gave teams the BAQs, dashboards and SSRS reports to run on it.",
+  s:["DMT loads with testing and fixes afterwards","BAQs and dashboards for day-to-day visibility","SSRS reports and Power BI for management reporting"],
+  c:["DMT","BAQ","SSRS","SQL","Power BI"]}
+];
+const skills=[
+ ["Epicor",["Epicor Kinetic","Epicor E10","BPM","Epicor Functions","BAQ","Application Studio","Kinetic Configurator","DMT"]],
+ ["Integration and code",["Epicor REST API","Webhooks","C#","LINQ","SQL","Scheduled scripts"]],
+ ["Reporting",["SSRS report customization","BAQ reports","Dashboards","Power BI","Microsoft Fabric"]],
+ ["Delivery",["Business process automation","Classic to Kinetic customization","Configurator uplift","Critical production support","UAT and go-live"]],
+ ["Education",["Executive Post Graduate Certification in Cloud Computing and DevOps, iHUB DivyaSampark @ IIT Roorkee"]]
+];
+const $=id=>document.getElementById(id);
+$("areas").innerHTML=areas.map(([h,p])=>`<div class="card"><h3>${h}</h3><p>${p}</p></div>`).join("");
+$("exp").innerHTML=exp.map(x=>`<li>${x}</li>`).join("");
+$("cases").innerHTML=cases.map(k=>`<article class="case"><div><div class="tag">${k.tag}</div><h3>${k.t}</h3><p style="margin-top:12px;color:var(--soft)">${k.d}</p><div class="chips">${k.c.map(x=>`<span>${x}</span>`).join("")}</div></div><ul class="steps">${k.s.map(x=>`<li>${x}</li>`).join("")}</ul></article>`).join("");
+$("skillset").innerHTML=skills.map(([h,l])=>`<div><h3>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
+}
+</script>
+</body>
+</html>
