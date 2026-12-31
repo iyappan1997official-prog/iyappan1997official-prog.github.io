@@ -4,10 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Iyappan Asaithambi portfolio</title>
-<meta name="claude:search" content="A one-page personal portfolio for an Epicor techno-functional consultant. Visitors read a summary, areas of expertise, experience, twelve filterable project case studies with problem, approach and outcome, skills and contact links. Styled like an ERP web client: dark app bar, light grey workspace, white panel cards with blue accents, and a drawn diagram of an ERP upgrade flow. Also known as a CV site, personal website or resume page.">
+<meta name="claude:search" content="A one-page personal portfolio for an Epicor techno-functional consultant. Visitors read a summary, areas of expertise, experience, twelve filterable project case studies with problem, approach and outcome, skills and contact links. Styled like an ERP web client home screen: dark teal icon rail, white profile panel, grey workspace and coloured menu tiles linking to each case study. Also known as a CV site, personal website or resume page.">
 <meta name="description" content="Iyappan Asaithambi, Epicor Kinetic and E10 technical consultant with 7 years of experience in BPMs, Epicor Functions, Application Studio, Product Configurator, REST integrations and Classic to Kinetic uplift.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=block" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#0d0d0d,#f2f2f2);--soft:light-dark(#555,#a8a8a8);--line:light-dark(#e2e2e2,#262626);--mint:#b8f5d0;--mintInk:#0d0d0d;--field:light-dark(#b8f5d0,#0f2a1c);--fieldInk:light-dark(#0d0d0d,#b8f5d0);--card:light-dark(#f6f6f6,#0e0e0e)}
@@ -151,14 +152,80 @@ nav .links a:hover,nav .links a:focus-visible{color:#fff;background:rgba(255,255
 .contact .btn.main{background:var(--blue);border-color:var(--blue);color:#fff}
 .contact .mail a{color:#9fd0ff}
 footer{background:var(--bar);color:#9fadbd;border-top:1px solid #2a3646}
+
+/* Kinetic home shell */
+:root{--rail:#03505d;--tb:#1786c9;--tt:#044c5c;--tp:#a9c7d3;--blue:light-dark(#0f72b0,#5cb3ea);--blueSoft:light-dark(#e3f0f8,#123447);--bg:light-dark(#eef1f4,#0f171d);--bar:#03505d}
+.mi{font-family:"Material Symbols Outlined";font-weight:normal;font-style:normal;font-size:24px;line-height:1;display:inline-block;white-space:nowrap;direction:ltr;-webkit-font-feature-settings:"liga";font-feature-settings:"liga";-webkit-font-smoothing:antialiased;width:1em;overflow:hidden}
+.rail{position:fixed;inset:0 auto 0 0;width:56px;background:var(--rail);display:flex;flex-direction:column;align-items:center;padding:10px 0;gap:4px;z-index:10;border:0;box-shadow:none}
+.rail a{width:44px;height:44px;display:grid;place-items:center;color:#fff;text-decoration:none;border-radius:4px}
+.rail a:hover,.rail a:focus-visible{background:rgba(255,255,255,.14);outline:none}
+.rail b{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.rail .gap{flex:1}
+.main{margin-left:56px}
+html{scroll-padding-top:16px}
+.hero{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);background:var(--bg);border:0;min-height:auto}
+.panel{background:var(--card);border-right:1px solid var(--line);padding:22px 16px;display:flex;flex-direction:column;gap:14px;box-shadow:2px 0 6px rgba(0,0,0,.06)}
+.who{display:flex;gap:14px;align-items:center}
+.avatar{width:64px;height:64px;flex:none;background:var(--tt);color:#fff;display:grid;place-items:center}
+.avatar .mi{font-size:44px}
+.nm{font-weight:700;font-size:16px}
+.sub{font-size:13px;color:var(--soft)}
+.lbl{font-size:13px;font-weight:600;color:var(--soft);border-bottom:1px solid var(--line);padding-bottom:6px;margin-top:6px}
+.fld{border-bottom:2px solid var(--tt);padding:4px 6px 6px;font-size:15px}
+.fld small{display:block;font-size:13px;color:var(--soft)}
+.pbtns{display:grid;gap:8px;margin-top:8px}
+.obtn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border:1px solid var(--tt);color:light-dark(#044c5c,#a9d8e6);text-decoration:none;border-radius:3px;font-size:15px;background:var(--card)}
+.obtn .mi{font-size:20px}
+.obtn:hover,.obtn:focus-visible{background:var(--blueSoft);outline:none}
+.hero .text{padding:clamp(24px,4vw,48px) clamp(16px,3vw,40px);gap:18px;justify-content:flex-start}
+.hero h1{font-size:clamp(32px,4.4vw,48px)}
+.stats div{background:var(--card)}
+.stats div{border-left-color:var(--tt)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:12px;margin-top:10px}
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:14px;min-height:104px;padding:14px 10px 16px;text-align:center;text-decoration:none;color:#fff;font-weight:600;font-size:15px;line-height:1.3;border-radius:2px}
+.tile .mi{font-size:32px}
+.tile.b{background:var(--tb)}.tile.t{background:var(--tt)}.tile.p{background:var(--tp);color:#0d1b22}
+.tile:hover,.tile:focus-visible{filter:brightness(1.08);outline:3px solid light-dark(#0d1b22,#fff);outline-offset:2px}
+.contact,footer{background:var(--rail)}
+footer{color:#cfe2e8;border-top:1px solid rgba(255,255,255,.15)}
+.metric{background:var(--tt)}
+.steps li::before,.cols .out li::before{background:var(--tb);border-color:var(--tb)}
+.cols h4{border-bottom-color:var(--tt)}
+.filters button[aria-pressed=true]{background:var(--tt);border-color:var(--tt)}
+.btn.main,.contact .btn.main{background:var(--tb);border-color:var(--tb)}
+.case .tag{color:light-dark(#044c5c,#a9d8e6)}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.panel{order:2;border-right:0;border-top:1px solid var(--line)}}
+@media(max-width:700px){.rail{inset:0 0 auto 0;width:auto;height:52px;flex-direction:row;justify-content:space-around;padding:4px 6px}.rail .gap{display:none}.main{margin-left:0;padding-top:52px}html{scroll-padding-top:64px}}
 </style>
 </head>
 <body>
 
-<nav><div class="wrap"><b><span class="app" aria-hidden="true"><i></i><i></i><i></i></span>Iyappan Asaithambi</b>
-<div class="links"><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#work">Case studies</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
-
-<header class="hero">
+<nav class="rail" aria-label="Sections">
+  <a href="#top" title="Home"><span class="mi">home</span><b>Home</b></a>
+  <a href="#work" title="Case studies"><span class="mi">apps</span><b>Case studies</b></a>
+  <a href="#expertise" title="Expertise"><span class="mi">dashboard</span><b>Expertise</b></a>
+  <a href="#experience" title="Experience"><span class="mi">work_history</span><b>Experience</b></a>
+  <a href="#skills" title="Skills"><span class="mi">construction</span><b>Skills</b></a>
+  <span class="gap"></span>
+  <a href="#contact" title="Contact"><span class="mi">account_circle</span><b>Contact</b></a>
+</nav>
+<div class="main">
+<header class="hero" id="top">
+  <aside class="panel">
+    <div class="who"><div class="avatar"><span class="mi">person</span></div>
+      <div><div class="nm">Iyappan Asaithambi</div><div class="sub">Techno-Functional Consultant</div><div class="sub">Chennai, India</div></div></div>
+    <div class="lbl">Profile</div>
+    <div class="fld"><small>Platform</small>Epicor Kinetic and E10</div>
+    <div class="fld"><small>Role</small>Epicor Techno-Functional Consultant</div>
+    <div class="fld"><small>Experience</small>7 years, 2019 to present</div>
+    <div class="fld"><small>Focus</small>Configurator · BPM · Functions · Integrations</div>
+    <div class="pbtns">
+      <a class="obtn" href="https://wa.me/918667426133" rel="noopener"><span class="mi">chat</span>WhatsApp</a>
+      <a class="obtn" href="mailto:iyappan1997official@gmail.com"><span class="mi">mail</span>Email</a>
+      <a class="obtn" href="https://www.linkedin.com/in/iyappan-asaithambi/" rel="noopener"><span class="mi">badge</span>LinkedIn</a>
+      <a class="obtn" href="https://www.epiusers.help/u/Iyappan" rel="noopener"><span class="mi">forum</span>EpiUsers</a>
+    </div>
+  </aside>
   <div class="text">
     <h1>Iyappan Asaithambi</h1>
     <div class="role"><strong>Epicor Techno-Functional Consultant</strong><span>Epicor Kinetic and E10 · 7 years · Chennai, India</span></div>
@@ -168,42 +235,7 @@ footer{background:var(--bar);color:#9fadbd;border-top:1px solid #2a3646}
       <div><strong>20+</strong>Product Configurators delivered</div>
       <div><strong>3–6 hrs → 15 min</strong>automated part and BOM creation</div>
     </div>
-    <div class="btns"><a class="btn main" href="#contact">Get in touch</a><a class="btn" href="#work">See case studies</a></div>
-  </div>
-  <div class="pic" aria-hidden="true">
-    <svg viewBox="0 0 520 520" fill="none" stroke="currentColor" stroke-width="2.5" font-family="Open Sans, Segoe UI, sans-serif">
-      <!-- classic -->
-      <rect x="30" y="40" width="190" height="130" rx="14" style="fill:var(--bg)"/>
-      <rect x="30" y="40" width="190" height="30" rx="14" fill="currentColor" opacity=".12"/>
-      <circle cx="50" cy="55" r="5" fill="currentColor"/><circle cx="66" cy="55" r="5" fill="currentColor" opacity=".5"/>
-      <text x="48" y="100" font-size="18" font-weight="700" fill="currentColor" stroke="none">Classic</text>
-      <rect x="48" y="115" width="120" height="10" rx="5" fill="currentColor" opacity=".25" stroke="none"/>
-      <rect x="48" y="134" width="80" height="10" rx="5" fill="currentColor" opacity=".25" stroke="none"/>
-      <!-- arrow -->
-      <path d="M220 105 C300 105 300 105 300 175" stroke-dasharray="6 7"/>
-      <path d="M290 165 L300 180 L310 165"/>
-      <!-- kinetic -->
-      <rect x="170" y="185" width="320" height="200" rx="18" style="fill:var(--bg)"/>
-      <rect x="170" y="185" width="320" height="40" rx="18" fill="currentColor" opacity=".9"/>
-      <text x="192" y="212" font-size="18" font-weight="700" style="fill:var(--bg)" stroke="none">Kinetic</text>
-      <rect x="192" y="245" width="130" height="56" rx="10" fill="currentColor" opacity=".1"/>
-      <text x="206" y="279" font-size="15" font-weight="500" fill="currentColor" stroke="none">BPM</text>
-      <rect x="338" y="245" width="130" height="56" rx="10" fill="currentColor" opacity=".1"/>
-      <text x="352" y="279" font-size="15" font-weight="500" fill="currentColor" stroke="none">Functions</text>
-      <rect x="192" y="313" width="130" height="56" rx="10" fill="currentColor" opacity=".1"/>
-      <text x="206" y="347" font-size="15" font-weight="500" fill="currentColor" stroke="none">App Studio</text>
-      <rect x="338" y="313" width="130" height="56" rx="10" fill="currentColor" opacity=".1"/>
-      <text x="352" y="347" font-size="15" font-weight="500" fill="currentColor" stroke="none">Configurator</text>
-      <!-- integrations -->
-      <path d="M100 300 L170 300"/><circle cx="80" cy="300" r="22" style="fill:var(--bg)"/>
-      <text x="62" y="345" font-size="14" fill="currentColor" stroke="none">REST API</text>
-      <path d="M72 300 h16 M80 292 v16"/>
-      <path d="M330 385 L330 440"/><rect x="250" y="440" width="160" height="50" rx="25" style="fill:var(--bg)"/>
-      <text x="272" y="471" font-size="15" font-weight="500" fill="currentColor" stroke="none">BAQ · SSRS · BI</text>
-      <path d="M430 185 L430 130"/><circle cx="430" cy="105" r="25" style="fill:var(--bg)"/>
-      <path d="M418 105 l8 8 l16 -16"/>
-      <text x="380" y="62" font-size="14" fill="currentColor" stroke="none">Tested in pilot</text>
-    </svg>
+    <div class="tiles" id="tiles" aria-label="Case study shortcuts"></div>
   </div>
 </header>
 
@@ -244,7 +276,8 @@ footer{background:var(--bar);color:#9fadbd;border-top:1px solid #2a3646}
   <div class="btns"><a class="btn main" href="https://wa.me/918667426133" rel="noopener">Chat on WhatsApp</a><a class="btn" href="https://www.linkedin.com/in/iyappan-asaithambi/" rel="noopener">LinkedIn</a><a class="btn" href="https://www.epiusers.help/u/Iyappan" rel="noopener">EpiUsers profile</a></div></div>
 </div></section>
 
-<footer><div class="wrap">© 2026 Iyappan Asaithambi · Epicor Techno-Functional Consultant · Chennai, India</div></footer>
+<footer><div class="wrap">© 2026 Iyappan Asaithambi · Epicor Techno-Functional Consultant · Chennai, India<br>Independent consultant portfolio. Not affiliated with or endorsed by Epicor Software Corporation. Epicor and Kinetic are trademarks of their owner.</div></footer>
+</div>
 
 <script>
 {
@@ -268,62 +301,62 @@ const exp=[
  "Supported critical production systems during business-critical hours, and led junior team members on delivery"
 ];
 const cases=[
- {cat:"Automation",t:"One-click part and multi-level BOM creation in Quote Engineering",m:"3–6 hrs → 15 min",ml:"per run, 92–96% less time",
+ {ic:"account_tree",sh:"Part & BOM Automation",cat:"Automation",t:"One-click part and multi-level BOM creation in Quote Engineering",m:"3–6 hrs → 15 min",ml:"per run, 92–96% less time",
   p:["Engineers created configured parts and their multi-level BOMs by hand in Quote Engineering, one part at a time.","Every child part had to exist before its parent, so users had to work out child-to-parent order themselves, and missed or wrongly linked children slipped through.","Checking the generated BOM against the quote meant manual side-by-side comparison."],
   a:["Mapped the dependency chain across every BOM level before writing any Epicor code.","Designed a tree-based algorithm that resolves a bottom-up creation order, starting from the deepest child.","Proved the algorithm in a lightweight sandbox that visualises BOM hierarchies, so edge cases were caught without creating and cleaning up test records in Epicor. Used AI in a structured way to generate test scenarios and edge cases, then checked every result against the business rules myself.","Wired the logic into Quote Engineering with Epicor Functions and an Application Studio Event Designer button.","Built a separate Epicor Function that compares the generated BOM with the Quote Engineering configuration and flags any difference."],
   o:["Process cut from about 3–6 hours to 15 minutes per run.","Single click instead of many manual steps.","Fewer missed child parts and wrong parent-child links, with an independent BOM check."],
   s:["Epicor Kinetic","Quote Engineering","Epicor Functions","Application Studio Event Designer","Tree algorithm"]},
- {cat:"Configurator",t:"20+ Product Configurators built, uplifted and kept running in production",m:"20+",ml:"configurators delivered",
+ {ic:"tune",sh:"Product Configurator",cat:"Configurator",t:"20+ Product Configurators built, uplifted and kept running in production",m:"20+",ml:"configurators delivered",
   p:["Classic configurators had to move to Kinetic with 100% of their functionality and the same BOM output, so quoting and production saw no change.","Configurators fail in ways the rest of Epicor does not: runs that stop with no meaningful error, screens that open blank, and debugging that works differently from Application Studio.","Method rules cannot simply be copied, and every Kinetic version update risks breaking something that used to work."],
   a:["Uplifted Classic configurators to Kinetic, keeping the same business logic and adapting UD Methods code to the Kinetic platform instead of copying it.","Built new Kinetic configurators from scratch, including parent configurators that call child configurators for modular, hierarchical products.","Recreated method rules carefully and validated each one, since there is no clean native copy.","Isolated silent failures and blank screens step by step, using debugging techniques suited to the configurator runtime.","Ran regression tests after every Kinetic version upgrade and environment update to catch compatibility issues early."],
   o:["20+ configurators delivered across Classic and Kinetic.","Same functionality and BOM output after the uplift, with configurators optimised to run faster.","Business-critical production issues fixed under time pressure, with no unplanned downtime."],
   s:["Kinetic Configurator","Classic Configurator","UD Methods","Method rules","C#","Regression testing"]},
- {cat:"Integration",t:"Epicor Kinetic to Salesforce sync through MuleSoft, with self-service recovery",m:"< 1 min",ml:"sync latency, built in 3–4 weeks",
+ {ic:"sync_alt",sh:"Salesforce Integration",cat:"Integration",t:"Epicor Kinetic to Salesforce sync through MuleSoft, with self-service recovery",m:"< 1 min",ml:"sync latency, built in 3–4 weeks",
   p:["One add, update or delete in Epicor can ripple across several linked tables, and Salesforce needed all of it with the right operation attached.","Network drops and integration errors could silently interrupt the sync.","Failed records had to be traceable and recoverable without calling a developer, and the client wanted a lower-cost route than Epicor Automation Studio."],
   a:["Evaluated Epicor Automation Studio, then designed a custom BPM-based integration that fit the client's budget.","Built BPMs that assemble the payload for MuleSoft, capturing cascading changes across 1–4 interconnected Epicor tables.","Used RowMod markers so MuleSoft and Salesforce know whether each row was added, updated or deleted.","Added automatic retries, up to 3 attempts, for recoverable failures.","Built an Epicor dashboard with logs where operators see failed transactions, investigate the error and retry them by hand.","Tested add, update, delete, cascading change and failure-recovery scenarios end to end."],
   o:["Near-real-time sync, under 1 minute in observed results.","Delivered in about 3–4 weeks with a custom approach built around the client's budget.","Integration health visible and fixable from inside Epicor."],
   s:["Epicor Kinetic","BPM","MuleSoft","Salesforce","RowMod handling","Epicor dashboards"]},
- {cat:"Manufacturing",t:"Custom post-MRP processing for multi-level job hierarchies (MLP)",m:"Multi-level",ml:"job-demand links, MRP re-run",
+ {ic:"schema",sh:"Post-MRP Processing",cat:"Manufacturing",t:"Custom post-MRP processing for multi-level job hierarchies (MLP)",m:"Multi-level",ml:"job-demand links, MRP re-run",
   p:["MRP pegging only links demand to supply on paper. The business needed real job-demand links (JobProd records) for selected relationships, rerouted across multi-level job hierarchies.","One wrong link at any level can break the parent-child structure of the whole job tree.","Custom logic must not start until standard MRP has really finished, and MRP gives no simple signal for that. The requirement itself started as a concept, not a spec."],
   a:["Turned the conceptual requirement into a staged workflow after assessing feasibility and the effect on standard MRP.","Analysed pegging relationships to pick the ones that needed real job-demand links, then created the JobProd records.","Rerouted selected supply-demand relationships with hierarchy-aware logic that respects dependencies at every level.","Built a separate scheduled monitoring function that reads status records in a UD table, telling apart \"MRP running\", \"MRP finished\" and \"custom step started\".","Triggered a second MRP run to recalculate the plan around the changed links, and validated results across different hierarchy shapes."],
   o:["Real job-demand links created automatically after MRP.","Each stage runs in the right order, with visible progress.","Dependency integrity kept across multi-level jobs."],
   s:["Epicor MRP","Multi-Level Pegging","JobProd","Epicor Functions","UD tables","Scheduled functions"]},
- {cat:"Manufacturing",t:"Make Direct, Get Request and Time Entry workflows that standard Epicor blocked",m:"3",ml:"shop-floor workflows unblocked",
+ {ic:"precision_manufacturing",sh:"Make Direct Workflows",cat:"Manufacturing",t:"Make Direct, Get Request and Time Entry workflows that standard Epicor blocked",m:"3",ml:"shop-floor workflows unblocked",
   p:["Standard Epicor restrictions stopped required scenarios: allocating by part for Make Direct jobs and releases in Fulfillment Workbench, requesting Make Direct and semi-finished material from stock, and moving material from Time Entry.","Disabling the restrictions globally would have broken every other allocation and material request."],
   a:["Studied the standard business-object behaviour to find exactly where each restriction fires.","Wrote pre- and post-processing BPMs that flip the Make Direct flag only for the qualifying scenario, run the allocation and picking, then restore the original flag.","Controlled warehouse and bin field behaviour on Get Request through a BPM on the operation-change event.","Added request-to-move and request-to-move-to-inventory options to Time Entry, with guided checkboxes, a BPM and an Epicor Function that switches the Material Request Queue transaction from MFG-WIP to MFG-STK when a UD field marks the case."],
   o:["Blocked manufacturing scenarios now complete inside Epicor.","Fewer manual workarounds on the shop floor.","Make Direct configuration always restored, with no side effects on unrelated workflows."],
   s:["BPM pre/post-processing","Epicor Functions","Application Studio","UD fields","Fulfillment Workbench","Material Request Queue"]},
- {cat:"Migration",t:"End-to-end data migration from JobBOSS² to Epicor Kinetic",m:"Master + operational",ml:"data, restartable from any failure",
+ {ic:"move_down",sh:"JobBOSS² Migration",cat:"Migration",t:"End-to-end data migration from JobBOSS² to Epicor Kinetic",m:"Master + operational",ml:"data, restartable from any failure",
   p:["JobBOSS² and Epicor Kinetic model data and business processes differently, so a direct copy was not possible.","Operational data needed heavy transformation, and a long migration that fails halfway cannot simply start over."],
   a:["Designed the whole architecture: source preparation, transformation, Epicor processing, logging and recovery.","Mapped master data entities and relationships into Epicor-ready structures.","Built a dedicated middleware layer for transformation that publishes a database view as the clean input for Epicor.","Built Epicor-side automation that loads the migration-ready records in an order Epicor's business rules accept.","Added stop-on-blocker handling with step-level logs, so a failure halts the run, is fixed by hand and resumes from the point it stopped.","Led junior team members through execution and issue resolution."],
   o:["Master and operational data migrated through one controlled workflow.","Every failure traceable to the exact step.","No full restarts after blocking errors."],
   s:["JobBOSS²","Epicor Kinetic","Custom middleware","SQL views","Epicor automation","Team lead"]},
- {cat:"Reporting",t:"Near-real-time Power BI dashboards on Epicor data through Microsoft Fabric",m:"Automated",ml:"Epicor to Power BI pipeline",
+ {ic:"bar_chart",sh:"Power BI on Fabric",cat:"Reporting",t:"Near-real-time Power BI dashboards on Epicor data through Microsoft Fabric",m:"Automated",ml:"Epicor to Power BI pipeline",
   p:["Business users needed timely operational insight, but Epicor data was hard to reach from outside tools and raw records were not report-ready.","Manual extraction and preparation took effort every time."],
   a:["Built BAQs for the required data and exposed them as Epicor REST endpoints.","Built Microsoft Fabric pipelines that call those endpoints on a schedule and ingest the raw data.","Cleansed, validated and transformed the data into structured reporting datasets.","Built interactive Power BI dashboards on the prepared data, with refresh aligned to the pipeline schedule."],
   o:["Epicor reporting data extracted automatically.","Less manual data preparation.","A repeatable BAQ to REST to Fabric to Power BI pipeline."],
   s:["BAQ","Epicor REST API","Microsoft Fabric","Power BI","Data pipelines"]},
- {cat:"Integration",t:"Taking over a third-party logistics application and integrating it with Epicor",m:"Limited handover",ml:"system reverse-engineered",
+ {ic:"hub",sh:"Logistics App Integration",cat:"Integration",t:"Taking over a third-party logistics application and integrating it with Epicor",m:"Limited handover",ml:"system reverse-engineered",
   p:["An external vendor had built a logistics application that tracks item usage, processing history and status, then the project moved to our team with little consolidated documentation.","Its data transformations were undocumented, and Epicor had to supply the data it expects."],
   a:["Reverse-engineered the .NET backend and Angular frontend.","Ran representative scenarios by hand and traced how records changed in SQL Server, rebuilding the business workflow from code, data and testing.","Built Epicor-side functionality that answers requests from the application with the data it needs.","Delivered custom Epicor reports for the business, working in Git alongside the existing codebase."],
   o:["The integration project continued without rebuilding the vendor's application.","Data exchange between Epicor Kinetic and the logistics application.","Undocumented workflows and data transformations mapped out."],
   s:["Epicor Kinetic",".NET","Angular","SQL Server","Git","Custom reports"]},
- {cat:"Finance",t:"Secure ACH payment files with automated transfer to the bank",m:"Manager-only",ml:"access, hands-free bank delivery",
+ {ic:"account_balance",sh:"ACH Bank Transfer",cat:"Finance",t:"Secure ACH payment files with automated transfer to the bank",m:"Manager-only",ml:"access, hands-free bank delivery",
   p:["Posted ACH payment files are sensitive, but any user could reach them.","Staff collected, sorted and copied every file to the bank's remote directory by hand, risking wrong placement and missed transfers."],
   a:["Designed role-based access so only users with the Manager role can view or change posted ACH files.","Wrote a Python script that picks up the ACH files Epicor generates, organises them into the required folder structure and transfers them to the bank server's directory.","Coordinated Epicor file generation with the external script as one end-to-end process."],
   o:["Payment files protected by role.","Bank file delivery automated and consistent.","Fewer manual handling errors."],
   s:["Epicor ERP","ACH payments","Role-based security","Python","Remote file transfer"]},
- {cat:"Automation",t:"Automatic Material Queue printing in the fulfillment process",m:"Only new",ml:"records print, to the right printer",
+ {ic:"print",sh:"Material Queue Printing",cat:"Automation",t:"Automatic Material Queue printing in the fulfillment process",m:"Only new",ml:"records print, to the right printer",
   p:["During bulk updates, Material Queue records that already existed got caught up with new ones, so reports risked being printed again.","Different record types needed to go to different printers."],
   a:["Built logic that detects only newly added MtlQueue records during bulk updates and ignores existing ones.","Routed each report to a printer chosen by MtlQueue record type.","Plugged the printing into the automated fulfillment flow."],
   o:["No duplicate prints.","Correct printer every time.","Less manual work in fulfillment."],
   s:["Epicor Kinetic","MtlQueue","BPM","Report automation","Printer routing"]},
- {cat:"Automation",t:"Intercompany PO to Sales Order notifications",m:"Event-driven",ml:"email between companies",
+ {ic:"mark_email_read",sh:"Intercompany PO to SO",cat:"Automation",t:"Intercompany PO to Sales Order notifications",m:"Event-driven",ml:"email between companies",
   p:["A PO in one Epicor company creates a Sales Order in the other, but teams on both sides had to chase each other manually to know it happened."],
   a:["Added BPM-driven email notifications to the intercompany PO-to-SO flow, firing when the PO is created and when the matching SO is generated."],
   o:["Automatic communication across companies.","Less manual follow-up.","Better visibility of intercompany orders."],
   s:["Epicor Kinetic","Intercompany","BPM","Email notifications"]},
- {cat:"Automation",t:"PDF merging and image sequencing desktop tool",m:"C#",ml:"Windows Forms utility",
+ {ic:"picture_as_pdf",sh:"PDF Merge Tool",cat:"Automation",t:"PDF merging and image sequencing desktop tool",m:"C#",ml:"Windows Forms utility",
   p:["Documents and images had to be put in the right order and merged into PDFs by hand."],
   a:["Built a standalone C# Windows Forms application that reads file records to work out the required order, arranges the images and merges the documents into one PDF."],
   o:["Less manual document preparation.","Consistent document order every time."],
@@ -341,7 +374,9 @@ $("areas").innerHTML=areas.map(([h,p])=>`<div class="card"><h3>${h}</h3><p>${p}<
 $("exp").innerHTML=exp.map(x=>`<li>${x}</li>`).join("");
 const cats=["All",...new Set(cases.map(k=>k.cat))];
 const li=a=>a.map(x=>`<li>${x}</li>`).join("");
-$("cases").innerHTML=cases.map(k=>`<article class="case" data-cat="${k.cat}"><div class="head"><div><div class="tag">${k.cat}</div><h3>${k.t}</h3></div><div class="metric"><strong>${k.m}</strong><span>${k.ml}</span></div></div><div class="cols"><div><h4>The real problem</h4><ul>${li(k.p)}</ul></div><div><h4>My approach</h4><ol class="steps">${li(k.a)}</ol></div><div><h4>Outcome</h4><ul class="out">${li(k.o)}</ul></div></div><div class="chips">${k.s.map(x=>`<span>${x}</span>`).join("")}</div></article>`).join("");
+const tc=["b","t","b","t","p","b","t","b","t","p","b","t"];
+$("tiles").innerHTML=cases.map((k,n)=>`<a class="tile ${tc[n]}" href="#case-${n}"><span>${k.sh}</span><span class="mi">${k.ic}</span></a>`).join("");
+$("cases").innerHTML=cases.map((k,n)=>`<article class="case" id="case-${n}" data-cat="${k.cat}"><div class="head"><div><div class="tag">${k.cat}</div><h3>${k.t}</h3></div><div class="metric"><strong>${k.m}</strong><span>${k.ml}</span></div></div><div class="cols"><div><h4>The real problem</h4><ul>${li(k.p)}</ul></div><div><h4>My approach</h4><ol class="steps">${li(k.a)}</ol></div><div><h4>Outcome</h4><ul class="out">${li(k.o)}</ul></div></div><div class="chips">${k.s.map(x=>`<span>${x}</span>`).join("")}</div></article>`).join("");
 $("filters").innerHTML=cats.map((c,n)=>`<button type="button" id="f-${n}" aria-pressed="${n?"false":"true"}" data-c="${c}">${c} <span>${c=="All"?cases.length:cases.filter(k=>k.cat==c).length}</span></button>`).join("");
 $("filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const c=b.dataset.c;for(const x of $("filters").children)x.setAttribute("aria-pressed",x===b);for(const a of document.querySelectorAll(".case"))a.hidden=!(c=="All"||a.dataset.cat==c);});
 $("skillset").innerHTML=skills.map(([h,l])=>`<div><h3>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
