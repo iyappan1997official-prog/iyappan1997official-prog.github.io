@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Iyappan Asaithambi portfolio</title>
-<meta name="claude:search" content="A one-page personal portfolio for an Epicor Kinetic and E10 technical consultant. Visitors read a summary, areas of expertise, experience timeline, selected project case studies, skills and contact links. Black and white layout with a mint colour field and a drawn diagram of an ERP upgrade flow. Also known as a CV site, personal website or resume page.">
+<meta name="claude:search" content="A one-page personal portfolio for an Epicor Kinetic and E10 technical consultant. Visitors read a summary, areas of expertise, experience, twelve filterable project case studies with problem, approach and outcome, skills and contact links. Black and white layout with a mint colour field and a drawn diagram of an ERP upgrade flow. Also known as a CV site, personal website or resume page.">
 <meta name="description" content="Iyappan Asaithambi, Epicor Kinetic and E10 technical consultant with 7 years of experience in BPMs, Epicor Functions, Application Studio, Product Configurator, REST integrations and Classic to Kinetic uplift.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,6 +47,7 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--
 .stats div{font-size:14px;color:var(--soft)}
 .stats strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:34px;color:var(--ink);line-height:1.1}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero .pic{order:-1;min-height:300px}}
+.scroll{overflow-x:auto}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
 .card{background:var(--card);border-radius:16px;padding:24px}
 .card h3{margin-bottom:10px}
@@ -59,16 +60,36 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--
 .job li{margin-bottom:6px}
 .now{display:inline-block;background:var(--mint);color:var(--mintInk);font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;margin-top:6px}
 @media(max-width:640px){.job{grid-template-columns:minmax(0,1fr);gap:8px}}
-.cases{display:grid;gap:18px}
-.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px;padding:32px;border-radius:20px;background:var(--card)}
-.case .tag{font-size:14px;color:var(--soft);margin-bottom:10px}
-.case h3{font-size:clamp(22px,2.6vw,30px)}
-.steps{display:grid;gap:10px;margin:0;padding:0;list-style:none}
-.steps li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start}
-.steps li::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--mint);border:2px solid var(--ink);margin-top:5px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.chips span{font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid var(--line)}
-@media(max-width:760px){.case{grid-template-columns:minmax(0,1fr);padding:24px}}
+.intro{color:var(--soft);font-size:17px;margin:-12px 0 22px}
+.filters{display:flex;gap:8px;padding-bottom:6px;margin-bottom:22px}
+.filters button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.filters button span{color:var(--soft);margin-left:4px}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters button[aria-pressed=true] span{color:inherit;opacity:.7}
+.filters button:focus-visible{outline:3px solid #2bbf74;outline-offset:2px}
+.cases{display:grid;gap:22px}
+.case{padding:clamp(20px,3vw,36px);border-radius:20px;background:var(--card)}
+.case[hidden]{display:none}
+.case .head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:start;padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.case .tag{font-size:14px;color:var(--soft);margin-bottom:8px}
+.case h3{font-size:clamp(21px,2.4vw,28px);max-width:30ch}
+.metric{background:var(--mint);color:var(--mintInk);border-radius:14px;padding:12px 16px;text-align:right;max-width:300px}
+.metric strong{display:block;font:700 clamp(22px,2.6vw,30px)/1.1 "Space Grotesk",sans-serif}
+.metric span{font-size:13px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,.9fr);gap:28px}
+.cols h4{font:700 16px "Space Grotesk",sans-serif;margin:0 0 10px}
+.cols ul{margin:0;padding-left:18px;color:var(--soft)}
+.cols li{margin-bottom:8px}
+.steps{display:grid;gap:10px;margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:start;margin:0;counter-increment:s}
+.steps li::before{content:counter(s);width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--bg);font:600 13px/24px Inter,sans-serif;text-align:center}
+.cols .out{list-style:none;padding:0;color:var(--ink)}
+.cols .out li{padding-left:22px;position:relative;font-weight:500}
+.cols .out li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:50%;background:var(--mint);border:2px solid var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.case .head{grid-template-columns:minmax(0,1fr)}.metric{text-align:left;justify-self:start}}
 .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px}
 .skills h3{font-size:17px;margin-bottom:12px}
 .skills ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
@@ -85,7 +106,7 @@ footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft)}
 <body>
 
 <nav><div class="wrap"><b>Iyappan Asaithambi</b>
-<div class="links"><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+<div class="links"><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#work">Case studies</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
 
 <header class="hero">
   <div class="text">
@@ -94,9 +115,10 @@ footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft)}
     <p class="lede">I turn manufacturing and supply chain requirements into Epicor solutions that people can rely on every day: BPMs and Epicor Functions, Application Studio screens, Product Configurators, REST integrations and Classic to Kinetic uplifts.</p>
     <div class="stats">
       <div><strong>7 years</strong>on Epicor E10 and Kinetic</div>
-      <div><strong>Classic to Kinetic</strong>uplift, incl. Configurator</div>
+      <div><strong>20+</strong>Product Configurators delivered</div>
+      <div><strong>3–6 hrs → 15 min</strong>automated part and BOM creation</div>
     </div>
-    <div class="btns"><a class="btn main" href="#contact">Get in touch</a><a class="btn" href="#work">See my work</a></div>
+    <div class="btns"><a class="btn main" href="#contact">Get in touch</a><a class="btn" href="#work">See case studies</a></div>
   </div>
   <div class="pic" aria-hidden="true">
     <svg viewBox="0 0 520 520" fill="none" stroke="currentColor" stroke-width="2.5" font-family="Space Grotesk, sans-serif">
@@ -153,7 +175,9 @@ footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft)}
 </div></section>
 
 <section id="work" class="band line"><div class="wrap">
-  <h2>Selected work</h2>
+  <h2>Case studies</h2>
+  <p class="intro">Twelve Epicor projects, each told the same way: the real problem behind the request, the approach I took inside Epicor, and what changed. Client names are left out.</p>
+  <div class="filters scroll" id="filters" role="toolbar" aria-label="Filter case studies"></div>
   <div class="cases" id="cases"></div>
 </div></section>
 
@@ -175,50 +199,101 @@ footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft)}
 <script>
 {
 const areas=[
- ["Classic to Kinetic uplift","Moving Classic customizations, BPMs and Product Configurators to Kinetic, then reworking and retesting what does not carry over."],
- ["Integrations","Connecting Epicor with external systems through the Epicor REST API, webhooks, scheduled scripts and file-based interfaces."],
- ["Migration","Data migration into Epicor with DMT, and moves from E10 to Kinetic with business processes intact."],
- ["Business logic","BPMs and Epicor Functions, written with C# and LINQ."],
- ["User experience","Application Studio and Kinetic customization, so screens match how people actually work."],
- ["Data and reporting","BAQs and dashboards, SSRS report and BAQ report customization, SQL and Power BI."],
- ["Multi-company environments","Setups across manufacturing, supply chain, finance and inventory."],
- ["Business process automation","Automating approvals, updates and notifications with BPMs, Epicor Functions and scheduled processes, so routine work runs without manual steps."],
- ["Critical production support","Supporting live production systems during critical hours: finding the cause fast, fixing it safely and keeping the business running."],
- ["Post-implementation support","From requirements, configuration and UAT through go-live, then fixing issues and refining the system as the business changes."]
+ ["Product Configurator","20+ configurators built, uplifted from Classic to Kinetic and upgraded across Kinetic versions, including parent-child configurators and UD Methods."],
+ ["BPMs and Epicor Functions","Pre- and post-processing BPMs that work around standard restrictions safely, plus Functions for transactions, validation and automation, in C# and LINQ."],
+ ["Manufacturing and MRP","Make Direct, Fulfillment Workbench, Material Request Queue, Time Entry, Quote Engineering BOMs and custom post-MRP processing for multi-level jobs."],
+ ["Integrations","Salesforce through MuleSoft, Epicor REST API, third-party .NET applications, bank file transfers, with retries, logs and recovery dashboards."],
+ ["Data migration","JobBOSS² to Epicor Kinetic migration with custom middleware, plus DMT loads and E10 to Kinetic moves."],
+ ["Data and reporting","BAQs, dashboards, SSRS and BAQ report customization, and Power BI on Microsoft Fabric pipelines."],
+ ["User experience","Application Studio layouts and Event Designer, turning multi-step tasks into one click."],
+ ["Critical production support","Finding root causes fast in live systems during business-critical hours, then fixing safely and testing for regressions."]
 ];
 const exp=[
- "Uplifted Classic customizations, BPMs and Product Configurators to Kinetic, rebuilding screens in Application Studio where needed",
- "Integrated Epicor with external systems through REST APIs, webhooks, scheduled scripts and file-based interfaces",
- "Handled data migration with DMT and E10 to Kinetic moves, including testing and fixes afterwards",
- "Built BPMs, Epicor Functions, BAQs, dashboards and SSRS reports to automate and report on business processes",
- "Worked with business teams from requirement gathering and solution design through UAT and go-live, followed by post-implementation support",
- "Supported multi-company environments, including critical production support during business-critical hours"
+ "Delivered 20+ Product Configurators across Classic and Kinetic, including Classic to Kinetic uplift with the same functionality and BOM output",
+ "Automated part and multi-level BOM creation in Quote Engineering, cutting 3–6 hours of work to 15 minutes",
+ "Integrated Epicor Kinetic with Salesforce through MuleSoft at under 1 minute latency, and with third-party .NET applications and bank servers",
+ "Designed and led a JobBOSS² to Epicor Kinetic data migration with custom middleware and restartable processing",
+ "Built custom post-MRP processing for multi-level job hierarchies and unblocked Make Direct and material workflows with BPMs",
+ "Built BAQs, dashboards, SSRS reports and Power BI on Microsoft Fabric for near-real-time reporting",
+ "Supported critical production systems during business-critical hours, and led junior team members on delivery"
 ];
 const cases=[
- {tag:"Upgrade · Manufacturing",t:"Product Configurator uplift from Classic to Kinetic",
-  d:"Uplifted 100% of the Product Configurators from Classic to Kinetic with the same functionality and the same BOM output, so sales and engineering kept getting exactly the results they relied on, on a faster, modern platform.",
-  s:["Kept every configurator's business logic intact: same inputs, same rules and the same BOM output","Adapted UD Methods code to the Kinetic platform, reworking what does not carry over from Classic instead of copying it","Optimized configurators to load and run faster in Kinetic","Validated each configurator in a pilot environment, comparing BOM output against Classic before go-live","Kept naming conventions consistent so rules stay easy to maintain after the move"],
-  c:["Kinetic Configurator","UD Methods","C#","BOM output","Pilot testing"]},
- {tag:"Integration",t:"Connecting Epicor to external systems",
-  d:"Built the links between Epicor and the systems around it, so data moves without re-keying.",
-  s:["Epicor REST API calls for real-time exchange","Webhooks and scheduled scripts for event and batch flows","File-based interfaces where the other side needs them"],
-  c:["Epicor REST API","Webhooks","Epicor Functions"]},
- {tag:"Migration and reporting",t:"Data migration and business reporting",
-  d:"Loaded data into Epicor with DMT during E10 to Kinetic moves, then gave teams the BAQs, dashboards and SSRS reports to run on it.",
-  s:["DMT loads with testing and fixes afterwards","BAQs and dashboards for day-to-day visibility","SSRS reports and Power BI for management reporting"],
-  c:["DMT","BAQ","SSRS","SQL","Power BI"]}
+ {cat:"Automation",t:"One-click part and multi-level BOM creation in Quote Engineering",m:"3–6 hrs → 15 min",ml:"per run, 92–96% less time",
+  p:["Engineers created configured parts and their multi-level BOMs by hand in Quote Engineering, one part at a time.","Every child part had to exist before its parent, so users had to work out child-to-parent order themselves, and missed or wrongly linked children slipped through.","Checking the generated BOM against the quote meant manual side-by-side comparison."],
+  a:["Mapped the dependency chain across every BOM level before writing any Epicor code.","Designed a tree-based algorithm that resolves a bottom-up creation order, starting from the deepest child.","Proved the algorithm in a lightweight sandbox that visualises BOM hierarchies, so edge cases were caught without creating and cleaning up test records in Epicor. Used AI in a structured way to generate test scenarios and edge cases, then checked every result against the business rules myself.","Wired the logic into Quote Engineering with Epicor Functions and an Application Studio Event Designer button.","Built a separate Epicor Function that compares the generated BOM with the Quote Engineering configuration and flags any difference."],
+  o:["Process cut from about 3–6 hours to 15 minutes per run.","Single click instead of many manual steps.","Fewer missed child parts and wrong parent-child links, with an independent BOM check."],
+  s:["Epicor Kinetic","Quote Engineering","Epicor Functions","Application Studio Event Designer","Tree algorithm"]},
+ {cat:"Configurator",t:"20+ Product Configurators built, uplifted and kept running in production",m:"20+",ml:"configurators delivered",
+  p:["Classic configurators had to move to Kinetic with 100% of their functionality and the same BOM output, so quoting and production saw no change.","Configurators fail in ways the rest of Epicor does not: runs that stop with no meaningful error, screens that open blank, and debugging that works differently from Application Studio.","Method rules cannot simply be copied, and every Kinetic version update risks breaking something that used to work."],
+  a:["Uplifted Classic configurators to Kinetic, keeping the same business logic and adapting UD Methods code to the Kinetic platform instead of copying it.","Built new Kinetic configurators from scratch, including parent configurators that call child configurators for modular, hierarchical products.","Recreated method rules carefully and validated each one, since there is no clean native copy.","Isolated silent failures and blank screens step by step, using debugging techniques suited to the configurator runtime.","Ran regression tests after every Kinetic version upgrade and environment update to catch compatibility issues early."],
+  o:["20+ configurators delivered across Classic and Kinetic.","Same functionality and BOM output after the uplift, with configurators optimised to run faster.","Business-critical production issues fixed under time pressure, with no unplanned downtime."],
+  s:["Kinetic Configurator","Classic Configurator","UD Methods","Method rules","C#","Regression testing"]},
+ {cat:"Integration",t:"Epicor Kinetic to Salesforce sync through MuleSoft, with self-service recovery",m:"< 1 min",ml:"sync latency, built in 3–4 weeks",
+  p:["One add, update or delete in Epicor can ripple across several linked tables, and Salesforce needed all of it with the right operation attached.","Network drops and integration errors could silently interrupt the sync.","Failed records had to be traceable and recoverable without calling a developer, and the client wanted a lower-cost route than Epicor Automation Studio."],
+  a:["Evaluated Epicor Automation Studio, then designed a custom BPM-based integration that fit the client's budget.","Built BPMs that assemble the payload for MuleSoft, capturing cascading changes across 1–4 interconnected Epicor tables.","Used RowMod markers so MuleSoft and Salesforce know whether each row was added, updated or deleted.","Added automatic retries, up to 3 attempts, for recoverable failures.","Built an Epicor dashboard with logs where operators see failed transactions, investigate the error and retry them by hand.","Tested add, update, delete, cascading change and failure-recovery scenarios end to end."],
+  o:["Near-real-time sync, under 1 minute in observed results.","Delivered in about 3–4 weeks with a custom approach built around the client's budget.","Integration health visible and fixable from inside Epicor."],
+  s:["Epicor Kinetic","BPM","MuleSoft","Salesforce","RowMod handling","Epicor dashboards"]},
+ {cat:"Manufacturing",t:"Custom post-MRP processing for multi-level job hierarchies (MLP)",m:"Multi-level",ml:"job-demand links, MRP re-run",
+  p:["MRP pegging only links demand to supply on paper. The business needed real job-demand links (JobProd records) for selected relationships, rerouted across multi-level job hierarchies.","One wrong link at any level can break the parent-child structure of the whole job tree.","Custom logic must not start until standard MRP has really finished, and MRP gives no simple signal for that. The requirement itself started as a concept, not a spec."],
+  a:["Turned the conceptual requirement into a staged workflow after assessing feasibility and the effect on standard MRP.","Analysed pegging relationships to pick the ones that needed real job-demand links, then created the JobProd records.","Rerouted selected supply-demand relationships with hierarchy-aware logic that respects dependencies at every level.","Built a separate scheduled monitoring function that reads status records in a UD table, telling apart \"MRP running\", \"MRP finished\" and \"custom step started\".","Triggered a second MRP run to recalculate the plan around the changed links, and validated results across different hierarchy shapes."],
+  o:["Real job-demand links created automatically after MRP.","Each stage runs in the right order, with visible progress.","Dependency integrity kept across multi-level jobs."],
+  s:["Epicor MRP","Multi-Level Pegging","JobProd","Epicor Functions","UD tables","Scheduled functions"]},
+ {cat:"Manufacturing",t:"Make Direct, Get Request and Time Entry workflows that standard Epicor blocked",m:"3",ml:"shop-floor workflows unblocked",
+  p:["Standard Epicor restrictions stopped required scenarios: allocating by part for Make Direct jobs and releases in Fulfillment Workbench, requesting Make Direct and semi-finished material from stock, and moving material from Time Entry.","Disabling the restrictions globally would have broken every other allocation and material request."],
+  a:["Studied the standard business-object behaviour to find exactly where each restriction fires.","Wrote pre- and post-processing BPMs that flip the Make Direct flag only for the qualifying scenario, run the allocation and picking, then restore the original flag.","Controlled warehouse and bin field behaviour on Get Request through a BPM on the operation-change event.","Added request-to-move and request-to-move-to-inventory options to Time Entry, with guided checkboxes, a BPM and an Epicor Function that switches the Material Request Queue transaction from MFG-WIP to MFG-STK when a UD field marks the case."],
+  o:["Blocked manufacturing scenarios now complete inside Epicor.","Fewer manual workarounds on the shop floor.","Make Direct configuration always restored, with no side effects on unrelated workflows."],
+  s:["BPM pre/post-processing","Epicor Functions","Application Studio","UD fields","Fulfillment Workbench","Material Request Queue"]},
+ {cat:"Migration",t:"End-to-end data migration from JobBOSS² to Epicor Kinetic",m:"Master + operational",ml:"data, restartable from any failure",
+  p:["JobBOSS² and Epicor Kinetic model data and business processes differently, so a direct copy was not possible.","Operational data needed heavy transformation, and a long migration that fails halfway cannot simply start over."],
+  a:["Designed the whole architecture: source preparation, transformation, Epicor processing, logging and recovery.","Mapped master data entities and relationships into Epicor-ready structures.","Built a dedicated middleware layer for transformation that publishes a database view as the clean input for Epicor.","Built Epicor-side automation that loads the migration-ready records in an order Epicor's business rules accept.","Added stop-on-blocker handling with step-level logs, so a failure halts the run, is fixed by hand and resumes from the point it stopped.","Led junior team members through execution and issue resolution."],
+  o:["Master and operational data migrated through one controlled workflow.","Every failure traceable to the exact step.","No full restarts after blocking errors."],
+  s:["JobBOSS²","Epicor Kinetic","Custom middleware","SQL views","Epicor automation","Team lead"]},
+ {cat:"Reporting",t:"Near-real-time Power BI dashboards on Epicor data through Microsoft Fabric",m:"Automated",ml:"Epicor to Power BI pipeline",
+  p:["Business users needed timely operational insight, but Epicor data was hard to reach from outside tools and raw records were not report-ready.","Manual extraction and preparation took effort every time."],
+  a:["Built BAQs for the required data and exposed them as Epicor REST endpoints.","Built Microsoft Fabric pipelines that call those endpoints on a schedule and ingest the raw data.","Cleansed, validated and transformed the data into structured reporting datasets.","Built interactive Power BI dashboards on the prepared data, with refresh aligned to the pipeline schedule."],
+  o:["Epicor reporting data extracted automatically.","Less manual data preparation.","A repeatable BAQ to REST to Fabric to Power BI pipeline."],
+  s:["BAQ","Epicor REST API","Microsoft Fabric","Power BI","Data pipelines"]},
+ {cat:"Integration",t:"Taking over a third-party logistics application and integrating it with Epicor",m:"Limited handover",ml:"system reverse-engineered",
+  p:["An external vendor had built a logistics application that tracks item usage, processing history and status, then the project moved to our team with little consolidated documentation.","Its data transformations were undocumented, and Epicor had to supply the data it expects."],
+  a:["Reverse-engineered the .NET backend and Angular frontend.","Ran representative scenarios by hand and traced how records changed in SQL Server, rebuilding the business workflow from code, data and testing.","Built Epicor-side functionality that answers requests from the application with the data it needs.","Delivered custom Epicor reports for the business, working in Git alongside the existing codebase."],
+  o:["The integration project continued without rebuilding the vendor's application.","Data exchange between Epicor Kinetic and the logistics application.","Undocumented workflows and data transformations mapped out."],
+  s:["Epicor Kinetic",".NET","Angular","SQL Server","Git","Custom reports"]},
+ {cat:"Finance",t:"Secure ACH payment files with automated transfer to the bank",m:"Manager-only",ml:"access, hands-free bank delivery",
+  p:["Posted ACH payment files are sensitive, but any user could reach them.","Staff collected, sorted and copied every file to the bank's remote directory by hand, risking wrong placement and missed transfers."],
+  a:["Designed role-based access so only users with the Manager role can view or change posted ACH files.","Wrote a Python script that picks up the ACH files Epicor generates, organises them into the required folder structure and transfers them to the bank server's directory.","Coordinated Epicor file generation with the external script as one end-to-end process."],
+  o:["Payment files protected by role.","Bank file delivery automated and consistent.","Fewer manual handling errors."],
+  s:["Epicor ERP","ACH payments","Role-based security","Python","Remote file transfer"]},
+ {cat:"Automation",t:"Automatic Material Queue printing in the fulfillment process",m:"Only new",ml:"records print, to the right printer",
+  p:["During bulk updates, Material Queue records that already existed got caught up with new ones, so reports risked being printed again.","Different record types needed to go to different printers."],
+  a:["Built logic that detects only newly added MtlQueue records during bulk updates and ignores existing ones.","Routed each report to a printer chosen by MtlQueue record type.","Plugged the printing into the automated fulfillment flow."],
+  o:["No duplicate prints.","Correct printer every time.","Less manual work in fulfillment."],
+  s:["Epicor Kinetic","MtlQueue","BPM","Report automation","Printer routing"]},
+ {cat:"Automation",t:"Intercompany PO to Sales Order notifications",m:"Event-driven",ml:"email between companies",
+  p:["A PO in one Epicor company creates a Sales Order in the other, but teams on both sides had to chase each other manually to know it happened."],
+  a:["Added BPM-driven email notifications to the intercompany PO-to-SO flow, firing when the PO is created and when the matching SO is generated."],
+  o:["Automatic communication across companies.","Less manual follow-up.","Better visibility of intercompany orders."],
+  s:["Epicor Kinetic","Intercompany","BPM","Email notifications"]},
+ {cat:"Automation",t:"PDF merging and image sequencing desktop tool",m:"C#",ml:"Windows Forms utility",
+  p:["Documents and images had to be put in the right order and merged into PDFs by hand."],
+  a:["Built a standalone C# Windows Forms application that reads file records to work out the required order, arranges the images and merges the documents into one PDF."],
+  o:["Less manual document preparation.","Consistent document order every time."],
+  s:["C#","Windows Forms","PDF processing"]}
 ];
 const skills=[
- ["Epicor",["Epicor Kinetic","Epicor E10","BPM","Epicor Functions","BAQ","Application Studio","Kinetic Configurator","DMT"]],
- ["Integration and code",["Epicor REST API","Webhooks","C#","LINQ","SQL","Scheduled scripts"]],
+ ["Epicor",["Epicor Kinetic","Epicor E10","BPM","Epicor Functions","BAQ","Application Studio","Kinetic Configurator","UD tables and fields","MRP and MLP","DMT"]],
+ ["Integration and code",["Epicor REST API","MuleSoft","Salesforce","C#","LINQ","Python",".NET","Angular","SQL Server","Git"]],
  ["Reporting",["SSRS report customization","BAQ reports","Dashboards","Power BI","Microsoft Fabric"]],
- ["Delivery",["Business process automation","Classic to Kinetic customization","Configurator uplift","Critical production support","UAT and go-live"]],
+ ["Delivery",["Business process automation","Classic to Kinetic uplift","Data migration","Critical production support","UAT and go-live","Team lead"]],
  ["Education",["Executive Post Graduate Certification in Cloud Computing and DevOps, iHUB DivyaSampark @ IIT Roorkee"]]
 ];
 const $=id=>document.getElementById(id);
 $("areas").innerHTML=areas.map(([h,p])=>`<div class="card"><h3>${h}</h3><p>${p}</p></div>`).join("");
 $("exp").innerHTML=exp.map(x=>`<li>${x}</li>`).join("");
-$("cases").innerHTML=cases.map(k=>`<article class="case"><div><div class="tag">${k.tag}</div><h3>${k.t}</h3><p style="margin-top:12px;color:var(--soft)">${k.d}</p><div class="chips">${k.c.map(x=>`<span>${x}</span>`).join("")}</div></div><ul class="steps">${k.s.map(x=>`<li>${x}</li>`).join("")}</ul></article>`).join("");
+const cats=["All",...new Set(cases.map(k=>k.cat))];
+const li=a=>a.map(x=>`<li>${x}</li>`).join("");
+$("cases").innerHTML=cases.map(k=>`<article class="case" data-cat="${k.cat}"><div class="head"><div><div class="tag">${k.cat}</div><h3>${k.t}</h3></div><div class="metric"><strong>${k.m}</strong><span>${k.ml}</span></div></div><div class="cols"><div><h4>The real problem</h4><ul>${li(k.p)}</ul></div><div><h4>My approach</h4><ol class="steps">${li(k.a)}</ol></div><div><h4>Outcome</h4><ul class="out">${li(k.o)}</ul></div></div><div class="chips">${k.s.map(x=>`<span>${x}</span>`).join("")}</div></article>`).join("");
+$("filters").innerHTML=cats.map((c,n)=>`<button type="button" id="f-${n}" aria-pressed="${n?"false":"true"}" data-c="${c}">${c} <span>${c=="All"?cases.length:cases.filter(k=>k.cat==c).length}</span></button>`).join("");
+$("filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const c=b.dataset.c;for(const x of $("filters").children)x.setAttribute("aria-pressed",x===b);for(const a of document.querySelectorAll(".case"))a.hidden=!(c=="All"||a.dataset.cat==c);});
 $("skillset").innerHTML=skills.map(([h,l])=>`<div><h3>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
 }
 </script>
