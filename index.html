@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Iyappan Asaithambi portfolio</title>
-<meta name="claude:search" content="A one-page personal portfolio for an Epicor Kinetic and E10 technical consultant. Visitors read a summary, areas of expertise, experience, twelve filterable project case studies with problem, approach and outcome, skills and contact links. Black and white layout with a mint colour field and a drawn diagram of an ERP upgrade flow. Also known as a CV site, personal website or resume page.">
+<meta name="claude:search" content="A one-page personal portfolio for an Epicor techno-functional consultant. Visitors read a summary, areas of expertise, experience, twelve filterable project case studies with problem, approach and outcome, skills and contact links. Styled like an ERP web client: dark app bar, light grey workspace, white panel cards with blue accents, and a drawn diagram of an ERP upgrade flow. Also known as a CV site, personal website or resume page.">
 <meta name="description" content="Iyappan Asaithambi, Epicor Kinetic and E10 technical consultant with 7 years of experience in BPMs, Epicor Functions, Application Studio, Product Configurator, REST integrations and Classic to Kinetic uplift.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#0d0d0d,#f2f2f2);--soft:light-dark(#555,#a8a8a8);--line:light-dark(#e2e2e2,#262626);--mint:#b8f5d0;--mintInk:#0d0d0d;--field:light-dark(#b8f5d0,#0f2a1c);--fieldInk:light-dark(#0d0d0d,#b8f5d0);--card:light-dark(#f6f6f6,#0e0e0e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Open Sans",Segoe UI,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Open Sans",Segoe UI,sans-serif;line-height:1.05;margin:0}
 h1{font-size:clamp(38px,6vw,64px);font-weight:700}
 h2{font-size:clamp(30px,4vw,44px);font-weight:700;margin-bottom:28px}
 h3{font-size:21px;font-weight:700}
@@ -28,7 +28,7 @@ img,svg{max-width:100%}
 .line{border-top:1px solid var(--line)}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
-nav b{font-family:"Space Grotesk",sans-serif;font-size:18px}
+nav b{font-family:"Open Sans",Segoe UI,sans-serif;font-size:18px}
 nav .links{display:flex;gap:4px;overflow-x:auto}
 nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;color:var(--soft)}
 nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--card)}
@@ -45,7 +45,7 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--
 .hero .pic svg{width:100%;height:auto;max-height:620px}
 .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:4px}
 .stats div{font-size:14px;color:var(--soft)}
-.stats strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:34px;color:var(--ink);line-height:1.1}
+.stats strong{display:block;font-family:"Open Sans",Segoe UI,sans-serif;font-size:34px;color:var(--ink);line-height:1.1}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero .pic{order:-1;min-height:300px}}
 .scroll{overflow-x:auto}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
@@ -55,14 +55,14 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--
 .tl{display:grid;gap:0}
 .job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;padding:28px 0;border-top:1px solid var(--line)}
 .job .when{color:var(--soft);font-size:15px}
-.job .when strong{display:block;color:var(--ink);font-size:17px;font-family:"Space Grotesk",sans-serif}
+.job .when strong{display:block;color:var(--ink);font-size:17px;font-family:"Open Sans",Segoe UI,sans-serif}
 .job ul{margin:12px 0 0;padding-left:20px}
 .job li{margin-bottom:6px}
 .now{display:inline-block;background:var(--mint);color:var(--mintInk);font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;margin-top:6px}
 @media(max-width:640px){.job{grid-template-columns:minmax(0,1fr);gap:8px}}
 .intro{color:var(--soft);font-size:17px;margin:-12px 0 22px}
 .filters{display:flex;gap:8px;padding-bottom:6px;margin-bottom:22px}
-.filters button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.filters button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px "Open Sans",sans-serif;cursor:pointer}
 .filters button span{color:var(--soft);margin-left:4px}
 .filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .filters button[aria-pressed=true] span{color:inherit;opacity:.7}
@@ -74,15 +74,15 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--
 .case .tag{font-size:14px;color:var(--soft);margin-bottom:8px}
 .case h3{font-size:clamp(21px,2.4vw,28px);max-width:30ch}
 .metric{background:var(--mint);color:var(--mintInk);border-radius:14px;padding:12px 16px;text-align:right;max-width:300px}
-.metric strong{display:block;font:700 clamp(22px,2.6vw,30px)/1.1 "Space Grotesk",sans-serif}
+.metric strong{display:block;font:700 clamp(22px,2.6vw,30px)/1.1 "Open Sans",Segoe UI,sans-serif}
 .metric span{font-size:13px}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,.9fr);gap:28px}
-.cols h4{font:700 16px "Space Grotesk",sans-serif;margin:0 0 10px}
+.cols h4{font:700 16px "Open Sans",Segoe UI,sans-serif;margin:0 0 10px}
 .cols ul{margin:0;padding-left:18px;color:var(--soft)}
 .cols li{margin-bottom:8px}
 .steps{display:grid;gap:10px;margin:0;padding:0;list-style:none;counter-reset:s}
 .steps li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:start;margin:0;counter-increment:s}
-.steps li::before{content:counter(s);width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--bg);font:600 13px/24px Inter,sans-serif;text-align:center}
+.steps li::before{content:counter(s);width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--bg);font:600 13px/24px "Open Sans",sans-serif;text-align:center}
 .cols .out{list-style:none;padding:0;color:var(--ink)}
 .cols .out li{padding-left:22px;position:relative;font-weight:500}
 .cols .out li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:50%;background:var(--mint);border:2px solid var(--ink)}
@@ -101,17 +101,67 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--
 .contact .btn.main{background:var(--mint);color:var(--mintInk);border-color:var(--mint)}
 @media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
 footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft)}
+
+/* Kinetic-style theme */
+:root{--bg:light-dark(#f2f4f7,#10161e);--ink:light-dark(#1f2a37,#e6ebf1);--soft:light-dark(#5b6878,#9fadbd);--line:light-dark(#d9e0e8,#2a3646);--card:light-dark(#fff,#18212c);--blue:light-dark(#0b6fc2,#4ea3ec);--blueSoft:light-dark(#e5f0fa,#163250);--bar:#17212d;--mint:var(--blueSoft);--mintInk:var(--blue);--field:light-dark(#0b6fc2,#0d3e69);--fieldInk:#fff}
+h1,h2,h3{letter-spacing:-.01em}
+h1{font-weight:700;font-size:clamp(36px,5.5vw,56px)}
+h2{font-weight:700;font-size:clamp(26px,3.4vw,36px)}
+nav{background:var(--bar);border-bottom:0;color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+nav b{display:flex;align-items:center;gap:12px;font-weight:600;font-size:17px}
+.app{display:grid;gap:4px;width:22px}.app i{display:block;height:3px;border-radius:2px;background:#fff}
+nav .links a{color:#c9d3de;border-radius:4px}
+nav .links a:hover,nav .links a:focus-visible{color:#fff;background:rgba(255,255,255,.1)}
+.hero{background:var(--card);border-bottom:1px solid var(--line)}
+.role{display:flex;flex-direction:column;gap:4px;max-width:none}
+.role strong{font-size:clamp(20px,2.4vw,26px);font-weight:700;color:var(--blue);line-height:1.2}
+.role span{font-size:16px;color:var(--soft)}
+.stats{gap:12px}
+.stats div{background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:4px;padding:10px 14px}
+.stats strong{font-size:24px;font-weight:700;color:var(--ink)}
+.btn{border-radius:4px;border:1px solid var(--blue);color:var(--blue);min-height:44px;padding:0 20px}
+.btn.main{background:var(--blue);color:#fff}
+.hero .pic{background:linear-gradient(160deg,var(--field),light-dark(#084f8c,#082a48))}
+.hero .pic svg rect[style*="fill:var(--bg)"],.hero .pic svg circle[style*="fill:var(--bg)"]{fill:rgba(255,255,255,.12)!important}.hero .pic svg text[style*="fill:var(--bg)"]{fill:#0b6fc2!important}
+.band.line{border-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:0;overflow:hidden}
+.card h3{font-size:16px;font-weight:600;margin:0;padding:12px 18px;border-bottom:1px solid var(--line);background:light-dark(#f7f9fb,#1d2734)}
+.card p{padding:14px 18px 18px;font-size:15px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:24px}
+.job .when strong{font-size:22px}
+.now{background:var(--blueSoft);color:var(--blue);border-radius:4px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:0;overflow:hidden}
+.case .head{padding:18px clamp(18px,2.5vw,28px);margin:0;background:light-dark(#f7f9fb,#1d2734);border-bottom:1px solid var(--line)}
+.case .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--blue);background:var(--blueSoft);padding:2px 10px;border-radius:4px}
+.case h3{font-size:clamp(19px,2vw,24px);font-weight:700}
+.case .cols{padding:22px clamp(18px,2.5vw,28px) 0}
+.case .chips{padding:0 clamp(18px,2.5vw,28px) 22px}
+.metric{background:var(--blue);color:#fff;border-radius:4px}
+.metric span{opacity:.9}
+.cols h4{font-size:13px;font-weight:700;color:var(--soft);text-transform:none;border-bottom:2px solid var(--blue);padding-bottom:6px;display:inline-block}
+.steps li::before{background:var(--blue);color:#fff}
+.cols .out li::before{background:var(--blue);border-color:var(--blue);border-radius:3px}
+.chips span{border-radius:4px;background:var(--bg)}
+.filters button{border-radius:4px;background:var(--card)}
+.filters button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.skills>div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.skills li{border-radius:4px;background:var(--bg);border:1px solid var(--line)}
+.contact{background:var(--bar);color:#fff}
+.contact .btn{border-color:#fff;color:#fff}
+.contact .btn.main{background:var(--blue);border-color:var(--blue);color:#fff}
+.contact .mail a{color:#9fd0ff}
+footer{background:var(--bar);color:#9fadbd;border-top:1px solid #2a3646}
 </style>
 </head>
 <body>
 
-<nav><div class="wrap"><b>Iyappan Asaithambi</b>
+<nav><div class="wrap"><b><span class="app" aria-hidden="true"><i></i><i></i><i></i></span>Iyappan Asaithambi</b>
 <div class="links"><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#work">Case studies</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
 
 <header class="hero">
   <div class="text">
     <h1>Iyappan Asaithambi</h1>
-    <div class="role">Epicor Kinetic and E10 Technical Consultant, Chennai, India</div>
+    <div class="role"><strong>Epicor Techno-Functional Consultant</strong><span>Epicor Kinetic and E10 · 7 years · Chennai, India</span></div>
     <p class="lede">I turn manufacturing and supply chain requirements into Epicor solutions that people can rely on every day: BPMs and Epicor Functions, Application Studio screens, Product Configurators, REST integrations and Classic to Kinetic uplifts.</p>
     <div class="stats">
       <div><strong>7 years</strong>on Epicor E10 and Kinetic</div>
@@ -121,7 +171,7 @@ footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft)}
     <div class="btns"><a class="btn main" href="#contact">Get in touch</a><a class="btn" href="#work">See case studies</a></div>
   </div>
   <div class="pic" aria-hidden="true">
-    <svg viewBox="0 0 520 520" fill="none" stroke="currentColor" stroke-width="2.5" font-family="Space Grotesk, sans-serif">
+    <svg viewBox="0 0 520 520" fill="none" stroke="currentColor" stroke-width="2.5" font-family="Open Sans, Segoe UI, sans-serif">
       <!-- classic -->
       <rect x="30" y="40" width="190" height="130" rx="14" style="fill:var(--bg)"/>
       <rect x="30" y="40" width="190" height="30" rx="14" fill="currentColor" opacity=".12"/>
@@ -194,7 +244,7 @@ footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft)}
   <div class="btns"><a class="btn main" href="https://wa.me/918667426133" rel="noopener">Chat on WhatsApp</a><a class="btn" href="https://www.linkedin.com/in/iyappan-asaithambi/" rel="noopener">LinkedIn</a><a class="btn" href="https://www.epiusers.help/u/Iyappan" rel="noopener">EpiUsers profile</a></div></div>
 </div></section>
 
-<footer><div class="wrap">© 2026 Iyappan Asaithambi · Epicor Kinetic and E10 Technical Consultant · Chennai, India</div></footer>
+<footer><div class="wrap">© 2026 Iyappan Asaithambi · Epicor Techno-Functional Consultant · Chennai, India</div></footer>
 
 <script>
 {
